@@ -2,7 +2,7 @@
 
 **Backend-focused software developer** building clean, practical, and maintainable systems.
 
-I specialize in **PHP** and **Laravel** for API development and backend tooling, with hands-on experience in **database design**, **Python**, and **Rust**. I care about well-structured code, consistent APIs, and developer experience — whether that means a reusable starter kit, a small CLI utility, or a full RESTful service.
+I specialize in **PHP** and **Laravel** for API development and backend tooling, with hands-on experience in **database design**, **Python**, **Rust**, and **terminal tools**. I care about well-structured code, consistent APIs, and developer experience — whether that means a reusable starter kit, a small CLI utility, or a full real-time application.
 
 ---
 
@@ -13,8 +13,10 @@ I specialize in **PHP** and **Laravel** for API development and backend tooling,
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat\&logo=php\&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat\&logo=laravel\&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009485?style=flat\&logo=fastapi\&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat\&logo=sqlalchemy\&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat\&logo=rust\&logoColor=white)
+![Ratatui](https://img.shields.io/badge/Ratatui-000000?style=flat\&logo=rust\&logoColor=white)
 
 **Data & Tools**
 
@@ -30,11 +32,15 @@ I specialize in **PHP** and **Laravel** for API development and backend tooling,
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat\&logo=javascript\&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat\&logo=tailwindcss\&logoColor=white)
 ![DaisyUI](https://img.shields.io/badge/DaisyUI-5A0EF8?style=flat\&logo=daisyui\&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat\&logo=react\&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat\&logo=typescript\&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-FBF0DF?style=flat\&logo=bun\&logoColor=black)
 
 **DevOps & Workflow**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat\&logo=git\&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat\&logo=linux\&logoColor=black)
 
 ---
 
@@ -54,19 +60,28 @@ I specialize in **PHP** and **Laravel** for API development and backend tooling,
 
 | Project | Description | Stack |
 | --- | --- | --- |
+| [**py-currency-converter**](https://github.com/mohamad-aka-slim/py-currency-converter) | Dependency-free currency conversion library and CLI with natural-language input, historical ECB rates, and friendly errors. | Python |
 | [**SQLAlchemy-2.0-Cheat-Sheet**](https://github.com/mohamad-aka-slim/SQLAlchemy-2.0-Cheat-Sheet) | Production-ready SQLAlchemy 2.0 reference covering Core + ORM, async, pooling, and Alembic migrations for intermediate Python developers. | Python · SQLAlchemy |
 
 ### Rust
 
 | Project | Description | Stack |
 | --- | --- | --- |
+| [**ratatui-json-editor**](https://github.com/mohamad-aka-slim/ratatui-json-editor) | Terminal JSON editor built with Ratatui — add key/value pairs in a TUI and pipe clean JSON to stdout. | Rust · Ratatui |
 | [**rust-pinger**](https://github.com/mohamad-aka-slim/rust-pinger) | Minimal async ICMP ping tool built with Tokio and surge-ping. | Rust |
 
 ### Full-Stack
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [**chat-bot**](https://github.com/mohamad-aka-slim/chat-bot) | Full-stack chat application with a Laravel API backend and modern web frontend. | PHP · Laravel · TypeScript · React |
+| [**chat-app**](https://github.com/mohamad-aka-slim/chat-app) | **Chatterbox** — realtime chat with rooms and persistent history over WebSockets, an async FastAPI + SQLAlchemy backend, and a responsive React frontend. | Python · FastAPI · React · TypeScript |
+
+### Tools & Reference
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| [**100-linux-commands**](https://github.com/mohamad-aka-slim/100-linux-commands) | Practical, beginner-friendly cheat sheet of 100 everyday Linux commands with real examples, safety notes, and distro-specific tips. | Markdown · Linux |
+| [**php-shell**](https://github.com/mohamad-aka-slim/php-shell) | Educational security lab exploring TCP relays, PTYs, and interpreter sockets — with hardening and detection notes for authorized use only. | PHP · Python |
 
 ---
 
