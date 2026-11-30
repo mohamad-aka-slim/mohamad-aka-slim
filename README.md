@@ -1,10 +1,20 @@
 # Mohamad
 
-**Backend-focused software developer** building clean, practical, and maintainable systems.
+## About
 
-I specialize in **PHP** and **Laravel** for API development and backend tooling, with hands-on experience in **database design**, **Python**, **Rust**, and **terminal tools**. I care about well-structured code, consistent APIs, and developer experience — whether that means a reusable starter kit, a small CLI utility, or a full real-time application.
+I'm a backend-focused developer who likes building software that is practical, predictable, and easy to maintain. Most of my work happens in **PHP** and **Laravel**, where I build APIs, starter kits, and database-backed tools. I explore the same problems in **Python** and **Rust** too — from data libraries and real-time services to small terminal utilities.
+
+**What I focus on:**
+
+- **API design** — clean routes, consistent response contracts, and documentation that stays useful.
+- **Developer experience** — starter kits, generators, and utilities that remove repetitive setup.
+- **Databases** — schema design and query patterns across MySQL, PostgreSQL, and SQLite.
+- **Systems & tools** — networking, WebSockets, terminals, and security fundamentals learned by building small things and taking them apart in a lab.
+
+I'm based in **Iran** and share what I build as open-source projects here on GitHub.
 
 ---
+
 
 ## 🧰 Tech Stack
 
