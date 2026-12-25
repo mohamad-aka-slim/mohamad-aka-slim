@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Mohamad — software, from dependable APIs to curious systems</title>
+  <desc id="desc">A dark charcoal banner with cyan and violet geometric lines, framing a software engineering portfolio.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090d14"/>
+      <stop offset="1" stop-color="#111426"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#59e1f2"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="1" cy="0" r="1">
+      <stop offset="0" stop-color="#6554c0" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#6554c0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="330" rx="18" fill="url(#background)"/>
+  <rect width="1200" height="330" rx="18" fill="url(#glow)"/>
+  <g fill="none" stroke="#a78bfa" stroke-opacity=".17">
+    <path d="M900 0h170l130 130v130"/>
+    <path d="M990 0l210 210"/>
+    <path d="M1200 72h-90l-64 64v194"/>
+    <circle cx="1068" cy="136" r="4" fill="#59e1f2" stroke="none"/>
+    <circle cx="1110" cy="210" r="4" fill="#a78bfa" stroke="none"/>
+    <path d="M0 274h150l28-28h104"/>
+  </g>
+  <path d="M74 78v174" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+  <text x="102" y="101" fill="#59e1f2" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" letter-spacing="3">MOHAMAD  /  SOFTWARE ENGINEER</text>
+  <text x="102" y="164" fill="#f1f5f9" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="43" font-weight="700">Software, from dependable APIs</text>
+  <text x="102" y="216" fill="#f1f5f9" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="43" font-weight="700">to <tspan fill="url(#accent)">curious systems.</tspan></text>
+  <text x="104" y="263" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" letter-spacing="1">BACKEND  ·  FULL-STACK  ·  RUST  ·  AI</text>
+</svg>

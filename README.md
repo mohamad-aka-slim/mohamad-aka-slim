@@ -1,113 +1,106 @@
-# Mohamad
+![Mohamad — software, from dependable APIs to curious systems](assets/profile-banner.svg)
+
+<p align="center">
+  <strong>SOFTWARE ENGINEER &nbsp;·&nbsp; FULL-STACK DEVELOPER &nbsp;·&nbsp; BACKEND-FOCUSED</strong>
+</p>
+
+<h1 align="center">Build the reliable layer.<br>Explore what comes next.</h1>
+
+<p align="center">
+  I build practical web software, with a focus on backend systems and APIs.<br>
+  Lately, I’ve been taking that curiosity into Rust, AI engineering, and application security.
+</p>
+
+<p align="center">
+  <a href="https://github.com/mohamad-aka-slim">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://t.me/Trr4p4rt">Telegram</a>
+</p>
+
+---
 
 ## About
 
-I'm a backend-focused developer who likes building software that is practical, predictable, and easy to maintain. Most of my work happens in **PHP** and **Laravel**, where I build APIs, starter kits, and database-backed tools. I explore the same problems in **Python** and **Rust** too — from data libraries and real-time services to small terminal utilities.
+I’m Mohamad, a software engineer interested in the details that make software dependable: clear API contracts, maintainable backend architecture, and useful developer tools. My public projects span Laravel and Python web development, React interfaces, and Rust terminal applications.
 
-**What I focus on:**
+I’m also exploring how AI systems are built and connected, learning systems programming through Rust, and developing a practical understanding of web and API security. I share experiments and useful tools as open source—learning in public, without pretending the learning is finished.
 
-- **API design** — clean routes, consistent response contracts, and documentation that stays useful.
-- **Developer experience** — starter kits, generators, and utilities that remove repetitive setup.
-- **Databases** — schema design and query patterns across MySQL, PostgreSQL, and SQLite.
-- **Systems & tools** — networking, WebSockets, terminals, and security fundamentals learned by building small things and taking them apart in a lab.
+## Technical toolkit
 
-I'm based in **Iran** and share what I build as open-source projects here on GitHub.
+The first group reflects technologies visible in my public projects. The second is where I’m actively expanding my knowledge—not a claim of production experience.
 
----
+**Project-backed**
 
+| Area | Technologies |
+| --- | --- |
+| Languages | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| Backend & APIs | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) |
+| Frontend | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) |
+| Data | ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
+| Systems & tools | ![Ratatui](https://img.shields.io/badge/Ratatui-20232A?style=flat-square&logo=rust&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-20232A?style=flat-square&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-20232A?style=flat-square&logo=git&logoColor=F05032) |
 
-## 🧰 Tech Stack
+**Exploring & interested in**
 
-**Backend & APIs**
+| Area | Current directions |
+| --- | --- |
+| Languages & frameworks | Node.js, NestJS, Next.js, and deeper Rust systems programming |
+| AI engineering | LLM fundamentals, AI APIs, agents, Model Context Protocol (MCP), and Hugging Face / Transformers |
+| Data & infrastructure | PostgreSQL, MySQL, Redis, Docker, Linux, and infrastructure fundamentals |
+| Security | Web application and API security; learning penetration testing in authorized environments |
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat\&logo=php\&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat\&logo=laravel\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009485?style=flat\&logo=fastapi\&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat\&logo=sqlalchemy\&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat\&logo=rust\&logoColor=white)
-![Ratatui](https://img.shields.io/badge/Ratatui-000000?style=flat\&logo=rust\&logoColor=white)
+## Selected projects
 
-**Data & Tools**
+Five original repositories that show the range of things I’m building. Each link goes to the source and its full setup details.
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat\&logo=mysql\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat\&logo=postgresql\&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat\&logo=sqlite\&logoColor=white)
-![Composer](https://img.shields.io/badge/Composer-885630?style=flat\&logo=composer\&logoColor=white)
+### [Larapi Core](https://github.com/mohamad-aka-slim/laravel-api-core)
 
-**Frontend**
+An API-only Laravel starter with JSON-first behavior, Sanctum bearer-token authentication, consistent response envelopes, OpenAPI documentation, and API resource scaffolding.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat\&logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat\&logo=javascript\&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat\&logo=tailwindcss\&logoColor=white)
-![DaisyUI](https://img.shields.io/badge/DaisyUI-5A0EF8?style=flat\&logo=daisyui\&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat\&logo=react\&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat\&logo=typescript\&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-FBF0DF?style=flat\&logo=bun\&logoColor=black)
+`PHP` · `Laravel` · A useful look at making API conventions and developer workflows consistent from the start.
 
-**DevOps & Workflow**
+### [Chatterbox](https://github.com/mohamad-aka-slim/chat-app)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat\&logo=linux\&logoColor=black)
+A real-time chat application with rooms, persistent history, and WebSockets. The backend uses FastAPI and async SQLAlchemy; the frontend uses React and TypeScript.
 
----
+`Python` · `FastAPI` · `SQLAlchemy` · `React` · `TypeScript` · A full-stack slice across async APIs, persistence, and a responsive client.
 
-## 🚀 Projects
+### [Ratatui Sys Monitor](https://github.com/mohamad-aka-slim/ratatui-sys-monitor)
 
-### Laravel & PHP
+A read-only Rust terminal monitor for CPU, memory, disks, and processes, with filtering and sorting. It sanitizes terminal-bound system text to guard against escape-sequence injection.
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**laravel-api-core**](https://github.com/mohamad-aka-slim/laravel-api-core) | API-only Laravel starter kit with JSON-first defaults, Sanctum bearer-token auth, standardized response envelopes, Swagger/OpenAPI docs, and a `make:api` scaffolding generator. | PHP · Laravel |
-| [**laravel-tasks-api**](https://github.com/mohamad-aka-slim/laravel-tasks-api) | RESTful task management API featuring authentication, task CRUD, filtering, pagination, and caching. | PHP · Laravel |
-| [**laravel-starter-kit-daisyui**](https://github.com/mohamad-aka-slim/laravel-starter-kit-daisyui) | Blade-first Laravel starter integrated with Tailwind CSS 4 and daisyUI 5, including a 65-component playground, theme switching, and feature tests. | PHP · Laravel · Blade · Tailwind |
-| [**simple-database-php-class**](https://github.com/mohamad-aka-slim/simple-database-php-class) | Lightweight PHP database class for connections and common CRUD operations using PDO or MySQLi. | PHP |
-| [**PHP-MetaLens**](https://github.com/mohamad-aka-slim/PHP-MetaLens) | PHP utility for reading image metadata and EXIF data from JPG, JPEG, and TIFF files. | PHP |
+`Rust` · `Ratatui` · `sysinfo` · A local systems tool where safe terminal rendering is part of the design.
 
-### Python
+### [Ratatui JSON Editor](https://github.com/mohamad-aka-slim/ratatui-json-editor)
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**py-currency-converter**](https://github.com/mohamad-aka-slim/py-currency-converter) | Dependency-free currency conversion library and CLI with natural-language input, historical ECB rates, and friendly errors. | Python |
-| [**SQLAlchemy-2.0-Cheat-Sheet**](https://github.com/mohamad-aka-slim/SQLAlchemy-2.0-Cheat-Sheet) | Production-ready SQLAlchemy 2.0 reference covering Core + ORM, async, pooling, and Alembic migrations for intermediate Python developers. | Python · SQLAlchemy |
+A small terminal UI for entering JSON key/value pairs. The interface writes to stderr, leaving stdout clean for piping the resulting JSON into other tools.
 
-### Rust
+`Rust` · `Ratatui` · A compact example of designing a CLI tool to compose cleanly with shell workflows.
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**ratatui-json-editor**](https://github.com/mohamad-aka-slim/ratatui-json-editor) | Terminal JSON editor built with Ratatui — add key/value pairs in a TUI and pipe clean JSON to stdout. | Rust · Ratatui |
-| [**rust-pinger**](https://github.com/mohamad-aka-slim/rust-pinger) | Minimal async ICMP ping tool built with Tokio and surge-ping. | Rust |
+### [2048 Terminal Game](https://github.com/mohamad-aka-slim/2048-rust)
 
-### Full-Stack
+A terminal implementation of 2048 with saved scores, undo, pause/resume, and careful terminal cleanup.
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**chat-app**](https://github.com/mohamad-aka-slim/chat-app) | **Chatterbox** — realtime chat with rooms and persistent history over WebSockets, an async FastAPI + SQLAlchemy backend, and a responsive React frontend. | Python · FastAPI · React · TypeScript |
+`Rust` · `Ratatui` · `Crossterm` · A focused systems exercise in state transitions, persistence, and terminal lifecycle.
 
-### Tools & Reference
+## Engineering roadmap
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**100-linux-commands**](https://github.com/mohamad-aka-slim/100-linux-commands) | Practical, beginner-friendly cheat sheet of 100 everyday Linux commands with real examples, safety notes, and distro-specific tips. | Markdown · Linux |
-| [**php-shell**](https://github.com/mohamad-aka-slim/php-shell) | Educational security lab exploring TCP relays, PTYs, and interpreter sockets — with hardening and detection notes for authorized use only. | PHP · Python |
+**01 — Stronger backend foundations**
 
----
+Keep exploring API design, maintainable architecture, and data modeling; broaden the toolkit with Node.js and NestJS.
 
-## 📊 GitHub Stats
+**02 — Intelligent applications**
 
-![Mohamad's GitHub stats](https://github-readme-stats.vercel.app/api?username=mohamad-aka-slim\&show_icons=true\&hide_border=true\&theme=transparent)
+Build understanding of LLM-backed features, model APIs, agents, and MCP, with attention to how these pieces fit into useful software.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohamad-aka-slim\&layout=compact\&hide_border=true\&theme=transparent)
+**03 — Systems and trust**
 
----
+Go deeper with Rust and Linux, while learning practical web and API security and authorized testing methods.
 
-## 📫 Get in Touch
+## GitHub activity
 
-* GitHub: [@mohamad-aka-slim](https://github.com/mohamad-aka-slim)
-* Telegram: [@Trr4p4rt](https://t.me/Trr4p4rt)
+I keep profile analytics native rather than relying on third-party stats images that may be unavailable or stale. GitHub’s contribution graph and activity are available on the [profile overview](https://github.com/mohamad-aka-slim?tab=overview), and the [repositories tab](https://github.com/mohamad-aka-slim?tab=repositories) shows the language mix and source projects.
 
----
+## Contact
 
-> Always learning, always building.
+- **GitHub:** [@mohamad-aka-slim](https://github.com/mohamad-aka-slim)
+- **Telegram:** [@Trr4p4rt](https://t.me/Trr4p4rt)
